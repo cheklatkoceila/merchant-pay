@@ -1,0 +1,24 @@
+# Dépendances / builds
+node_modules/
+frontend/dist/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données locales et secrets
+backend/merchant_pay.db
+backend/*.db
+backend/uploads/
+*.db-journal
+.env
+config.env
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
