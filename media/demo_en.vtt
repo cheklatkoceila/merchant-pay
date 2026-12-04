@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.400 line:88%
+Step 1 · Signing in to the merchant space.
+
+2
+00:00:04.500 --> 00:00:09.000 line:88%
+The merchant signs in with their email, or with Google.
+
+3
+00:00:09.200 --> 00:00:13.800 line:88%
+The dashboard sums up the takings and flags what changes right away.
+
+4
+00:00:14.400 --> 00:00:18.400 line:88%
+Step 2 · All transactions: search, filters, export and printing.
+
+5
+00:00:18.500 --> 00:00:23.400 line:88%
+“Declined” filter: each payment shows its channel and its till.
+
+6
+00:00:23.600 --> 00:00:29.600 line:88%
+A transaction’s details, like a till receipt, with its context.
+
+7
+00:00:30.400 --> 00:00:37.400 line:88%
+Step 3 · Collections over the chosen period: collected, declined, refunded, cancelled.
+
+8
+00:00:37.600 --> 00:00:45.600 line:88%
+By till: till 2 and online sales decline far more than till 1.
+
+9
+00:00:46.400 --> 00:00:52.600 line:88%
+Step 4 · Drop in activity detected: −27% over 7 days, mostly on the POS terminal.
+
+10
+00:00:52.800 --> 00:00:56.800 line:88%
+On the curve, the red dot marks an unusually weak day.
+
+11
+00:00:57.000 --> 00:01:01.600 line:88%
+The assistant explains the drop, in writing or by voice, in French, Arabic or English.
+
+12
+00:01:02.400 --> 00:01:06.600 line:88%
+Step 5 · The alerts generated, each with its reason and a link to the details.
+
+13
+00:01:06.800 --> 00:01:11.200 line:88%
+Diagnosis: 60% of declines come from till 2; about 520,865 DZD recoverable per month.
+
+14
+00:01:11.400 --> 00:01:17.600 line:88%
+The calendar anticipates holidays; alerts also arrive by email and on the phone.
+
+15
+00:01:18.400 --> 00:01:24.200 line:88%
+Step 6 · Simulation: +15% transactions, that is +524,532 DZD per month.
+
+16
+00:01:24.400 --> 00:01:30.200 line:88%
+Over 12 months, with a 3-month ramp-up: the cumulative effect on collections.
+
+17
+00:01:32.400 --> 00:01:35.800 line:88%
+Step 7 · The add-on module: the probability of getting credit, with a 30-day free trial.
+
+18
+00:01:36.000 --> 00:01:40.600 line:88%
+One click on “Calculate my probability”: nothing to fill in, the calculation reads the transactions in the background.
+
+19
+00:01:40.800 --> 00:01:44.800 line:88%
+2,055 transactions, 20 indicators, comparison with the category, then the model: 93%, credit_accorde = 1.
+
+20
+00:01:45.000 --> 00:01:48.400 line:88%
+The data used: each indicator against credit-granted and credit-refused businesses.
+
+21
+00:01:48.600 --> 00:01:52.000 line:88%
+credit_accorde is never set by hand: it comes from a K-Means segmentation on 3 criteria.
+
+22
+00:01:52.200 --> 00:01:55.000 line:88%
+Indicative financing up to 5,010,000 DZD; the request goes to the bank in one click.
+
+23
+00:01:55.200 --> 00:01:57.800 line:88%
+On the bank side: the requests to decide, with the model card.
+
+24
+00:01:58.400 --> 00:02:01.000 line:88%
+Step 8 · Several shops? “Add a business” from My business.
+
+25
+00:02:01.200 --> 00:02:04.400 line:88%
+Name, category, 5 months of demo data and the 1,900 DZD monthly plan.
+
+26
+00:02:04.600 --> 00:02:07.600 line:88%
+The new business has its own management: dashboard, transactions, alerts and score.
+
+27
+00:02:07.800 --> 00:02:11.200 line:88%
+The overview adds it all up: account total, share of each business, change and alerts.
+
+28
+00:02:11.400 --> 00:02:13.800 line:88%
+A one-click summary, in Arabic, French or English.
+
+29
+00:02:14.200 --> 00:02:15.900 line:88%
+Merchant Pay — Collect. Understand. Decide.

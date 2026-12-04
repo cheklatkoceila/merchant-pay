@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.400 line:88%
+Étape 1 · Connexion à l’espace commerçant.
+
+2
+00:00:04.500 --> 00:00:09.000 line:88%
+Le commerçant se connecte avec son e-mail, ou avec Google.
+
+3
+00:00:09.200 --> 00:00:13.800 line:88%
+Le tableau de bord résume la recette et signale aussitôt ce qui change.
+
+4
+00:00:14.400 --> 00:00:18.400 line:88%
+Étape 2 · Toutes les transactions : recherche, filtres, export et impression.
+
+5
+00:00:18.500 --> 00:00:23.400 line:88%
+Filtre « Rejetées » : chaque paiement indique son canal et sa caisse.
+
+6
+00:00:23.600 --> 00:00:29.600 line:88%
+Le détail d’une transaction, comme un ticket de caisse, avec son contexte.
+
+7
+00:00:30.400 --> 00:00:37.400 line:88%
+Étape 3 · Les encaissements sur la période choisie : encaissé, rejeté, remboursé, annulé.
+
+8
+00:00:37.600 --> 00:00:45.600 line:88%
+Par caisse : la caisse 2 et la vente en ligne refusent bien plus que la caisse 1.
+
+9
+00:00:46.400 --> 00:00:52.600 line:88%
+Étape 4 · Baisse d’activité détectée : −27 % sur 7 jours, surtout sur le TPE.
+
+10
+00:00:52.800 --> 00:00:56.800 line:88%
+Sur la courbe, le point rouge marque une journée anormalement faible.
+
+11
+00:00:57.000 --> 00:01:01.600 line:88%
+L’assistant explique la baisse, à l’écrit ou à la voix, en français, en arabe ou en anglais.
+
+12
+00:01:02.400 --> 00:01:06.600 line:88%
+Étape 5 · Les alertes générées, chacune avec sa raison et un lien vers le détail.
+
+13
+00:01:06.800 --> 00:01:11.200 line:88%
+Diagnostic : 60 % des refus viennent de la caisse 2 ; environ 520 865 DA récupérables par mois.
+
+14
+00:01:11.400 --> 00:01:17.600 line:88%
+Le calendrier anticipe les fêtes ; les alertes arrivent aussi par e-mail et sur le téléphone.
+
+15
+00:01:18.400 --> 00:01:24.200 line:88%
+Étape 6 · Simulation : +15 % de transactions, soit +524 532 DA par mois.
+
+16
+00:01:24.400 --> 00:01:30.200 line:88%
+Sur 12 mois, avec une mise en place en 3 mois : l’effet cumulé sur les encaissements.
+
+17
+00:01:32.400 --> 00:01:35.800 line:88%
+Étape 7 · Le module complémentaire : la probabilité d’obtenir un crédit, avec 30 jours d’essai gratuit.
+
+18
+00:01:36.000 --> 00:01:40.600 line:88%
+Un clic sur « Calculer ma probabilité » : rien à remplir, le calcul lit les transactions en arrière-plan.
+
+19
+00:01:40.800 --> 00:01:44.800 line:88%
+2 055 transactions, 20 indicateurs, comparaison à la catégorie, puis le modèle : 93 %, credit_accorde = 1.
+
+20
+00:01:45.000 --> 00:01:48.400 line:88%
+Les données utilisées : chaque indicateur face aux commerces au crédit accordé et refusé.
+
+21
+00:01:48.600 --> 00:01:52.000 line:88%
+credit_accorde n’est jamais fixé à la main : il vient d’une segmentation K-Means sur 3 critères.
+
+22
+00:01:52.200 --> 00:01:55.000 line:88%
+Financement indicatif jusqu’à 5 010 000 DA ; la demande part à la banque en un clic.
+
+23
+00:01:55.200 --> 00:01:57.800 line:88%
+Côté banque : les demandes à décider, avec la fiche du modèle.
+
+24
+00:01:58.400 --> 00:02:01.000 line:88%
+Étape 8 · Plusieurs commerces ? « Ajouter une activité » depuis Mon commerce.
+
+25
+00:02:01.200 --> 00:02:04.400 line:88%
+Nom, catégorie, 5 mois de démonstration et la formule à 1 900 DA par mois.
+
+26
+00:02:04.600 --> 00:02:07.600 line:88%
+La nouvelle activité a sa propre gestion : tableau de bord, transactions, alertes et score.
+
+27
+00:02:07.800 --> 00:02:11.200 line:88%
+La vue globale additionne tout : total du compte, part de chaque activité, évolution et alertes.
+
+28
+00:02:11.400 --> 00:02:13.800 line:88%
+Un résumé en un clic, en arabe, en français ou en anglais.
+
+29
+00:02:14.200 --> 00:02:15.900 line:88%
+Merchant Pay — Encaissez. Comprenez. Décidez.
