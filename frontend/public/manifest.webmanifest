@@ -1,0 +1,18 @@
+{
+  "name": "Merchant Pay",
+  "short_name": "Merchant Pay",
+  "description": "Encaissez. Comprenez. Décidez. Le pilotage des encaissements électroniques des commerçants.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#0b3d2e",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

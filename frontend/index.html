@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b3d2e" />
+    <meta name="description" content="Merchant Pay : suivez vos encaissements électroniques et pilotez votre commerce." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Merchant Pay</title>
+    <script>
+      // Thème et langue appliqués avant le premier affichage (pas de flash clair en mode sombre)
+      try {
+        var th = localStorage.getItem('mp_theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+        var lg = localStorage.getItem('mp_lang') || ((navigator.language || 'fr').slice(0, 2))
+        if (['fr', 'en', 'ar'].indexOf(lg) < 0) lg = 'fr'
+        document.documentElement.dataset.theme = th
+        document.documentElement.lang = lg
+        document.documentElement.dir = lg === 'ar' ? 'rtl' : 'ltr'
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
