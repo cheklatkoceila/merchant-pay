@@ -1,0 +1,31 @@
+merchant_id,business_name,category,city,address,phone,email,monthly_goal
+MER-1106,Boutique Zinat,Retail & Apparel,Alger,"44, rue principale, Alger",0617184524,mer1106@merchantpay.test,2230000.0
+MER-1409,Agence Horizon Évasion,Travel & Hospitality,Alger,"45, rue principale, Alger",0791462944,mer1409@merchantpay.test,980000.0
+MER-1434,Café des Remparts,Food & Dining,Béjaïa,"12, rue principale, Béjaïa",0524910615,mer1434@merchantpay.test,4120000.0
+MER-1488,Résidence Bleu Marine,Travel & Hospitality,Béjaïa,"116, rue principale, Béjaïa",0677745887,mer1488@merchantpay.test,900000.0
+MER-1520,Agence Rihla Tours,Travel & Hospitality,Constantine,"79, rue principale, Constantine",0651412094,mer1520@merchantpay.test,730000.0
+MER-2424,Pizzeria La Corniche,Food & Dining,Oran,"41, rue principale, Oran",0757323515,mer2424@merchantpay.test,2860000.0
+MER-2535,Restaurant Le Djurdjura,Food & Dining,Tizi Ouzou,"99, rue principale, Tizi Ouzou",0551923646,mer2535@merchantpay.test,3850000.0
+MER-2679,Mode Taddart,Retail & Apparel,Tizi Ouzou,"54, rue principale, Tizi Ouzou",0663537927,mer2679@merchantpay.test,3920000.0
+MER-2824,Chaussures El Wafa,Retail & Apparel,Oran,"115, rue principale, Oran",0594172022,mer2824@merchantpay.test,1740000.0
+MER-3286,Boutique Nour,Retail & Apparel,Annaba,"105, rue principale, Annaba",0541059051,mer3286@merchantpay.test,2170000.0
+MER-3547,Pharmacie Ibn Sina,Healthcare & Pharmacy,Alger,"71, rue principale, Alger",0647750342,mer3547@merchantpay.test,4390000.0
+MER-3615,Cyber Espace Net,Digital Services & Telecom,Boumerdès,"108, rue principale, Boumerdès",0638243829,mer3615@merchantpay.test,1720000.0
+MER-4257,Tech Zone,Electronics & Tech,Sétif,"51, rue principale, Sétif",0558605438,mer4257@merchantpay.test,1450000.0
+MER-4527,Prêt-à-porter Yasmine,Retail & Apparel,Constantine,"59, rue principale, Constantine",0575811658,mer4527@merchantpay.test,3340000.0
+MER-4582,Maroquinerie Tamazgha,Retail & Apparel,Béjaïa,"5, rue principale, Béjaïa",0642287529,mer4582@merchantpay.test,3140000.0
+MER-4611,Grill Les Oliviers,Food & Dining,Blida,"51, rue principale, Blida",0570807529,mer4611@merchantpay.test,7440000.0
+MER-4657,Atelier Lalla Fatma,Retail & Apparel,Tlemcen,"95, rue principale, Tlemcen",0513508152,mer4657@merchantpay.test,3390000.0
+MER-4811,Snack El Medina,Food & Dining,Constantine,"95, rue principale, Constantine",0754995951,mer4811@merchantpay.test,5220000.0
+MER-5012,Supérette El Baraka,Groceries & Supermarkets,Tizi Ouzou,"53, rue principale, Tizi Ouzou",0741758780,mer5012@merchantpay.test,10410000.0
+MER-5506,Supermarché Les Palmiers,Groceries & Supermarkets,Alger,"7, rue principale, Alger",0738281431,mer5506@merchantpay.test,4060000.0
+MER-5552,Pâtisserie Tassili,Food & Dining,Alger,"23, rue principale, Alger",0756868070,mer5552@merchantpay.test,5160000.0
+MER-5557,Kids Mode Mitidja,Retail & Apparel,Blida,"115, rue principale, Blida",0524424687,mer5557@merchantpay.test,1930000.0
+MER-6574,Gîte Les Cèdres,Travel & Hospitality,Tizi Ouzou,"5, rue principale, Tizi Ouzou",0598144278,mer6574@merchantpay.test,1470000.0
+MER-7873,Alimentation Générale Amel,Groceries & Supermarkets,Sétif,"34, rue principale, Sétif",0518359969,mer7873@merchantpay.test,5340000.0
+MER-7912,Boutique Sidi Fredj,Retail & Apparel,Alger,"112, rue principale, Alger",0660051414,mer7912@merchantpay.test,3500000.0
+MER-7924,Supérette Ennour,Groceries & Supermarkets,Batna,"72, rue principale, Batna",0592655716,mer7924@merchantpay.test,6050000.0
+MER-8359,Restaurant Le Hoggar,Food & Dining,Sétif,"30, rue principale, Sétif",0762477953,mer8359@merchantpay.test,3360000.0
+MER-9279,Pharmacie El Chifa,Healthcare & Pharmacy,Oran,"77, rue principale, Oran",0792553696,mer9279@merchantpay.test,3050000.0
+MER-9928,Café des Sources,Food & Dining,Bouira,"88, rue principale, Bouira",0722128530,mer9928@merchantpay.test,1780000.0
+MER-9935,Multiservices Flexy Pro,Digital Services & Telecom,Oran,"18, rue principale, Oran",0740129530,mer9935@merchantpay.test,4140000.0

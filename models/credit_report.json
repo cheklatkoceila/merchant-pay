@@ -1,0 +1,321 @@
+{
+  "version": "credit-1.0.0",
+  "entraine_le": "2026-11-24 20:40",
+  "scikit_learn": "1.9.1",
+  "modele": "foret_aleatoire",
+  "modele_nom": "Forêt aléatoire (Random Forest)",
+  "calibration": "sigmoïde (Platt), validation croisée à 5 plis",
+  "jeu": {
+    "transactions": 435625,
+    "commercants": 300,
+    "periode": [
+      "2026-05-01",
+      "2026-11-22"
+    ],
+    "observation": [
+      "2026-05-01",
+      "2026-09-30"
+    ],
+    "performance": [
+      "2026-10-01",
+      "2026-11-22"
+    ],
+    "entrainement": 225,
+    "test": 75
+  },
+  "etiquette": {
+    "methode": "K-Means (k = 2) sur indicateurs centrés-réduits, puis partage à la médiane de la marge",
+    "indicateurs": [
+      "ca_mensuel_rel",
+      "jours_actifs_rel",
+      "taux_rejet_rel"
+    ],
+    "centre_sain": {
+      "ca_mensuel_rel": 0.5206,
+      "jours_actifs_rel": 0.0868,
+      "taux_rejet_rel": -0.0232
+    },
+    "centre_fragile": {
+      "ca_mensuel_rel": -1.0155,
+      "jours_actifs_rel": -0.2526,
+      "taux_rejet_rel": 0.0932
+    },
+    "taille_groupe_sain_kmeans": 166,
+    "accord_kmeans_etiquette": 0.9466666666666667,
+    "part_credit_accorde": 0.5,
+    "commercants": 300
+  },
+  "comparaison": {
+    "regression_logistique": {
+      "nom": "Régression logistique",
+      "auc": 0.947,
+      "auc_ecart_type": 0.0179,
+      "exactitude": 0.9022,
+      "f1": 0.9035,
+      "brier": 0.0781
+    },
+    "foret_aleatoire": {
+      "nom": "Forêt aléatoire (Random Forest)",
+      "auc": 0.9518,
+      "auc_ecart_type": 0.0091,
+      "exactitude": 0.92,
+      "f1": 0.9179,
+      "brier": 0.0746
+    },
+    "gradient_boosting": {
+      "nom": "Gradient boosting (HistGradientBoosting)",
+      "auc": 0.947,
+      "auc_ecart_type": 0.0209,
+      "exactitude": 0.9111,
+      "f1": 0.9107,
+      "brier": 0.0784
+    },
+    "extra_trees": {
+      "nom": "Extra Trees",
+      "auc": 0.9407,
+      "auc_ecart_type": 0.0192,
+      "exactitude": 0.9289,
+      "f1": 0.927,
+      "brier": 0.0758
+    }
+  },
+  "test": {
+    "exactitude": 0.8667,
+    "precision": 0.8462,
+    "rappel": 0.8919,
+    "f1": 0.8684,
+    "auc": 0.9246,
+    "brier": 0.1034,
+    "matrice_confusion": {
+      "vrais_refus": 32,
+      "faux_accords": 6,
+      "faux_refus": 4,
+      "vrais_accords": 33
+    }
+  },
+  "importances": [
+    {
+      "indicateur": "jours_actifs_rel",
+      "importance": 0.0168,
+      "ecart_type": 0.0136
+    },
+    {
+      "indicateur": "ca_mensuel_rel",
+      "importance": 0.0126,
+      "ecart_type": 0.0092
+    },
+    {
+      "indicateur": "actifs_30j_rel",
+      "importance": 0.0111,
+      "ecart_type": 0.0076
+    },
+    {
+      "indicateur": "rejet_30j_rel",
+      "importance": 0.0094,
+      "ecart_type": 0.0062
+    },
+    {
+      "indicateur": "evolution_rejets",
+      "importance": 0.0085,
+      "ecart_type": 0.0042
+    },
+    {
+      "indicateur": "taux_rejet_rel",
+      "importance": 0.0067,
+      "ecart_type": 0.0092
+    },
+    {
+      "indicateur": "ronds_excess",
+      "importance": 0.0049,
+      "ecart_type": 0.0032
+    },
+    {
+      "indicateur": "nuit_excess",
+      "importance": 0.0036,
+      "ecart_type": 0.0031
+    },
+    {
+      "indicateur": "anciennete",
+      "importance": 0.002,
+      "ecart_type": 0.0007
+    },
+    {
+      "indicateur": "tendance_30j",
+      "importance": 0.0018,
+      "ecart_type": 0.003
+    },
+    {
+      "indicateur": "part_digital",
+      "importance": 0.0017,
+      "ecart_type": 0.0015
+    },
+    {
+      "indicateur": "taux_remboursement",
+      "importance": 0.0014,
+      "ecart_type": 0.0018
+    },
+    {
+      "indicateur": "volatilite",
+      "importance": 0.0011,
+      "ecart_type": 0.0104
+    },
+    {
+      "indicateur": "regularite",
+      "importance": 0.0006,
+      "ecart_type": 0.0033
+    },
+    {
+      "indicateur": "panier_rel",
+      "importance": 0.0001,
+      "ecart_type": 0.0017
+    },
+    {
+      "indicateur": "taux_annulation",
+      "importance": -0.0007,
+      "ecart_type": 0.0018
+    },
+    {
+      "indicateur": "inactivite_max",
+      "importance": -0.0011,
+      "ecart_type": 0.0038
+    },
+    {
+      "indicateur": "diversite_canaux",
+      "importance": -0.0011,
+      "ecart_type": 0.0013
+    },
+    {
+      "indicateur": "tendance",
+      "importance": -0.0023,
+      "ecart_type": 0.0038
+    },
+    {
+      "indicateur": "concentration_pic",
+      "importance": -0.0074,
+      "ecart_type": 0.0041
+    }
+  ],
+  "controle": {
+    "par_profil": [
+      {
+        "profil": "rejets",
+        "famille": "fragile",
+        "commercants": 22,
+        "part_accordes": 0.136,
+        "score_moyen": 22.0,
+        "exactitude": 0.818,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "irregulier",
+        "famille": "fragile",
+        "commercants": 38,
+        "part_accordes": 0.105,
+        "score_moyen": 9.6,
+        "exactitude": 0.895,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "declin",
+        "famille": "fragile",
+        "commercants": 53,
+        "part_accordes": 0.094,
+        "score_moyen": 15.6,
+        "exactitude": 0.887,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "nouveau_fragile",
+        "famille": "fragile",
+        "commercants": 15,
+        "part_accordes": 0.067,
+        "score_moyen": 20.8,
+        "exactitude": 0.933,
+        "signales_atypiques": 1
+      },
+      {
+        "profil": "gonflement",
+        "famille": "fragile",
+        "commercants": 22,
+        "part_accordes": 0.0,
+        "score_moyen": 16.8,
+        "exactitude": 0.909,
+        "signales_atypiques": 21
+      },
+      {
+        "profil": "croissance",
+        "famille": "regulier",
+        "commercants": 38,
+        "part_accordes": 0.947,
+        "score_moyen": 91.0,
+        "exactitude": 0.921,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "nouveau_sain",
+        "famille": "regulier",
+        "commercants": 15,
+        "part_accordes": 0.933,
+        "score_moyen": 79.2,
+        "exactitude": 0.933,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "stable",
+        "famille": "regulier",
+        "commercants": 82,
+        "part_accordes": 0.915,
+        "score_moyen": 83.7,
+        "exactitude": 0.902,
+        "signales_atypiques": 0
+      },
+      {
+        "profil": "saisonnier",
+        "famille": "regulier",
+        "commercants": 15,
+        "part_accordes": 0.8,
+        "score_moyen": 74.9,
+        "exactitude": 0.933,
+        "signales_atypiques": 0
+      }
+    ],
+    "gonflements": {
+      "commercants": 22,
+      "scores_defavorables": 20,
+      "signales_par_les_garde_fous": 21,
+      "fausses_alertes_autres_profils": 1
+    },
+    "exactitude_hors_echantillon": 0.9,
+    "auc_hors_echantillon": 0.943
+  },
+  "indicateurs": [
+    "ca_mensuel_rel",
+    "jours_actifs_rel",
+    "taux_rejet_rel",
+    "taux_remboursement",
+    "taux_annulation",
+    "panier_rel",
+    "tendance",
+    "volatilite",
+    "regularite",
+    "inactivite_max",
+    "diversite_canaux",
+    "part_digital",
+    "evolution_rejets",
+    "concentration_pic",
+    "ronds_excess",
+    "nuit_excess",
+    "tendance_30j",
+    "rejet_30j_rel",
+    "actifs_30j_rel",
+    "anciennete"
+  ],
+  "seuils": {
+    "decision": 50,
+    "tranches": [
+      40,
+      60,
+      80
+    ]
+  }
+}

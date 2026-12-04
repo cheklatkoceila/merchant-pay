@@ -1,0 +1,86 @@
+{
+  "status_by_channel": {
+    "TPE / POS Terminal": {
+      "Accepted": 0.8081,
+      "Declined": 0.0606,
+      "Cancelled": 0.0505,
+      "Refunded": 0.0808,
+      "_n": 49
+    },
+    "E-commerce (CIB / Edahabia)": {
+      "Accepted": 0.7475,
+      "Declined": 0.1212,
+      "Cancelled": 0.0707,
+      "Refunded": 0.0606,
+      "_n": 49
+    },
+    "Mobile App": {
+      "Accepted": 0.8125,
+      "Declined": 0.075,
+      "Cancelled": 0.0875,
+      "Refunded": 0.025,
+      "_n": 30
+    },
+    "Contactless / NFC": {
+      "Accepted": 0.8438,
+      "Declined": 0.0781,
+      "Cancelled": 0.0625,
+      "Refunded": 0.0156,
+      "_n": 14
+    },
+    "Bank Transfer / Virement": {
+      "Accepted": 0.8448,
+      "Declined": 0.0862,
+      "Cancelled": 0.0517,
+      "Refunded": 0.0172,
+      "_n": 8
+    }
+  },
+  "amount_lognormal": {
+    "Food & Dining": {
+      "mu": 8.9058,
+      "sigma": 1.0613,
+      "_n": 29
+    },
+    "Retail & Apparel": {
+      "mu": 9.0504,
+      "sigma": 0.9905,
+      "_n": 37
+    },
+    "Groceries & Supermarkets": {
+      "mu": 9.0131,
+      "sigma": 1.0747,
+      "_n": 18
+    },
+    "Healthcare & Pharmacy": {
+      "mu": 9.0269,
+      "sigma": 0.9978,
+      "_n": 13
+    },
+    "Travel & Hospitality": {
+      "mu": 9.0805,
+      "sigma": 0.9623,
+      "_n": 17
+    },
+    "Digital Services & Telecom": {
+      "mu": 8.7856,
+      "sigma": 1.0787,
+      "_n": 14
+    },
+    "Electronics & Tech": {
+      "mu": 9.209,
+      "sigma": 1.0887,
+      "_n": 22
+    }
+  },
+  "prior_status": {
+    "Accepted": 0.88,
+    "Declined": 0.06,
+    "Cancelled": 0.04,
+    "Refunded": 0.02
+  },
+  "shrinkage": {
+    "status": 50.0,
+    "amount": 15.0
+  }
+}
